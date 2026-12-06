@@ -1,3 +1,10 @@
+<?php
+session_start();
+if (empty($_SESSION['admin_user'])) {
+	header("Location: admin.php");
+	exit;
+}
+?>
 <html>
 <body>
 <h2>hii admin</h2>

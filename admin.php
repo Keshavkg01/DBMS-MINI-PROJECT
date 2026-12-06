@@ -45,9 +45,11 @@ if(!empty($_POST['user']) && !empty($_POST['pass'])) {
 	{
 	session_start();
 	$_SESSION['sess_user']=$user;
+	$_SESSION['admin_user']=$user;
 
 	/* Redirect browser */
 	header("Location: ainfo.php");
+	exit;
 	}
 	} else {
 	echo "Invalid username or password!";
